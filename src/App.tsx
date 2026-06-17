@@ -9,7 +9,7 @@ function App() {
       <section id="center">
 
         <div>
-          <h1>Get started</h1>
+          <h1>Comece agora</h1>
           <p>
             Edit <code>src/App.tsx</code> and save to test <code>HMR</code>
           </p>
@@ -19,7 +19,7 @@ function App() {
           className="counter"
           onClick={() => setCount((count) => count + 1)}
         >
-          Count is {count}
+          Contagem {count}
         </button>
       </section>
 
