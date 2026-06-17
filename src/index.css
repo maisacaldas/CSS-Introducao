@@ -1,11 +1,11 @@
 :root {
-  --text: #6b6375;
-  --text-h: #ff6200;
+  --text: #281400;
+  --text-h: #281400;
   --bg: #ffdfcb;
   --border: #e5e4e7;
   --code-bg: #f4f3ec;
-  --accent: #ff6200;
-  --accent-bg: #62270040;
+  --accent: #331400;
+  --accent-bg: #33140040;
   --accent-border: rgba(170, 59, 255, 0.5);
   --social-bg: rgba(244, 243, 236, 0.5);
   --shadow:

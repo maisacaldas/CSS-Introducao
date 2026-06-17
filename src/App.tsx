@@ -6,8 +6,8 @@ function App() {
 
   return (
     <>
-      <section id="center">
-
+      <section id="center"
+      style={{ backgroundColor: count >= 10 ? 'lightgreen' : 'undefined' }}>
         <div>
           <h1>Comece agora</h1>
           <p>
